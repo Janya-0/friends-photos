@@ -20,3 +20,6 @@
 япаля и герда    и яя
 <img width="228" height="167" alt="image" src="https://github.com/user-attachments/assets/80cae3a0-89c7-458e-ae63-da796915c094" />
 дуэль герды и меня
+
+<img width="394" height="243" alt="image" src="https://github.com/user-attachments/assets/0903fadb-1837-42f3-8256-6cbfb0331bf8" />
+ники йа ави и канари танцевлаьная чумаа
