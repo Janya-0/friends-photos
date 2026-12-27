@@ -23,3 +23,7 @@
 
 <img width="394" height="243" alt="image" src="https://github.com/user-attachments/assets/0903fadb-1837-42f3-8256-6cbfb0331bf8" />
 ники йа ави и канари танцевлаьная чумаа
+  <br>
+<img width="382" height="207" alt="image" src="https://github.com/user-attachments/assets/e1de50ab-db14-4efa-8de6-18fedc813e38" />
+Я ДИОДА И ДИАНА
+  <br>
